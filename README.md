@@ -1,6 +1,6 @@
 # Sapori Italiani
 
-Brand website for **Sapori Italiani** — Italienische Feinkost von René Roncadin, auf den Wochenmärkten in Vorarlberg (Feldkirch, Dornbirn, Bregenz).
+Brand website for **Sapori Italiani** — Italienische Feinkost von Guerrino Longhino, auf den Wochenmärkten in Vorarlberg (Feldkirch, Dornbirn, Bregenz).
 
 Static site, no build step. Trilingual (DE / EN / IT) via a JS dictionary.
 

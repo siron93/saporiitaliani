@@ -16,7 +16,7 @@ const I18N = {
 
     "about.eyebrow": "Über uns",
     "about.title": "Italienische Feinkost mit Herz",
-    "about.p1": "Sapori Italiani ist mehr als ein Marktstand – es ist eine Einladung an Italien. Mit Leidenschaft bringt René Roncadin handverlesene Spezialitäten von kleinen italienischen Produzenten nach Vorarlberg.",
+    "about.p1": "Sapori Italiani ist mehr als ein Marktstand – es ist eine Einladung an Italien. Mit Leidenschaft bringt Guerrino Longhino handverlesene Spezialitäten von kleinen italienischen Produzenten nach Vorarlberg.",
     "about.p2": "Reife Käse aus den Bergen, traditionelle Salumi, sonnengereifte Oliven und feine Antipasti: jedes Produkt erzählt seine Geschichte – ehrlich, regional, und mit dem unverkennbaren Geschmack <em>la dolce vita</em>.",
     "about.li1": "Direktimport von Familienbetrieben",
     "about.li2": "Frische Ware – jede Woche neu",
@@ -71,7 +71,7 @@ const I18N = {
 
     "about.eyebrow": "About",
     "about.title": "Italian fine foods, with heart",
-    "about.p1": "Sapori Italiani is more than a market stand – it’s an invitation to Italy. With passion, René Roncadin brings handpicked specialties from small Italian producers to Vorarlberg.",
+    "about.p1": "Sapori Italiani is more than a market stand – it’s an invitation to Italy. With passion, Guerrino Longhino brings handpicked specialties from small Italian producers to Vorarlberg.",
     "about.p2": "Mountain cheeses, traditional salumi, sun-ripened olives and refined antipasti: every product tells its story – honest, regional, and with the unmistakable flavour of <em>la dolce vita</em>.",
     "about.li1": "Direct import from family producers",
     "about.li2": "Fresh stock – every week",
@@ -126,7 +126,7 @@ const I18N = {
 
     "about.eyebrow": "Chi siamo",
     "about.title": "Specialità italiane, con il cuore",
-    "about.p1": "Sapori Italiani è più di un banco al mercato – è un invito in Italia. Con passione, René Roncadin porta in Vorarlberg specialità selezionate da piccoli produttori italiani.",
+    "about.p1": "Sapori Italiani è più di un banco al mercato – è un invito in Italia. Con passione, Guerrino Longhino porta in Vorarlberg specialità selezionate da piccoli produttori italiani.",
     "about.p2": "Formaggi di montagna, salumi tradizionali, olive maturate al sole e antipasti ricercati: ogni prodotto racconta la sua storia – sincero, regionale, con l’inconfondibile sapore della <em>dolce vita</em>.",
     "about.li1": "Importazione diretta da aziende familiari",
     "about.li2": "Prodotti freschi – ogni settimana",
