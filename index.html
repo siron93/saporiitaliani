@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Sapori Italiani – Italienische Feinkost in Vorarlberg</title>
+<meta name="description" content="Sapori Italiani – Italienische Feinkost von René Roncadin. Frische Käse, Salumi, Oliven und Antipasti auf den Wochenmärkten in Feldkirch, Dornbirn und Bregenz." />
+<meta name="theme-color" content="#faf6ef" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Top tricolore ribbon -->
+<div class="ribbon" aria-hidden="true">
+  <span class="ribbon-stripe ribbon-green"></span>
+  <span class="ribbon-stripe ribbon-white"></span>
+  <span class="ribbon-stripe ribbon-red"></span>
+</div>
+
+<header class="site-header" id="top">
+  <a class="brand" href="#top" aria-label="Sapori Italiani – Startseite">
+    <span class="brand-mark">Sapori italiani</span>
+    <span class="brand-sub" data-i18n="brand.sub">Italienische Feinkost</span>
+  </a>
+
+  <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Menü öffnen">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav class="primary-nav" id="primary-nav">
+    <a href="#about"    data-i18n="nav.about">Über uns</a>
+    <a href="#products" data-i18n="nav.products">Produkte</a>
+    <a href="#markets"  data-i18n="nav.markets">Märkte</a>
+    <a href="#contact"  data-i18n="nav.contact">Kontakt</a>
+
+    <label class="lang-select">
+      <span class="visually-hidden" data-i18n="nav.language">Sprache</span>
+      <select id="lang" aria-label="Language">
+        <option value="de">DE – Deutsch</option>
+        <option value="en">EN – English</option>
+        <option value="it">IT – Italiano</option>
+      </select>
+    </label>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-art" aria-hidden="true">
+    <img src="assets/hero-tuscany.jpg" alt="" loading="eager" />
+  </div>
+  <div class="hero-inner">
+    <p class="eyebrow" data-i18n="hero.eyebrow">Vorarlberg · Wochenmärkte</p>
+    <h1 class="display">
+      <span class="display-script">Sapori italiani</span>
+      <span class="display-sub" data-i18n="hero.tagline">Ein Stück Italien für zuhause</span>
+    </h1>
+    <p class="lede" data-i18n="hero.lede">
+      Handverlesene Spezialitäten – Käse, Salumi, Oliven, Antipasti und mehr –
+      direkt aus Italien, frisch auf Ihren Tisch.
+    </p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#markets" data-i18n="hero.cta">Märkte &amp; Zeiten</a>
+      <a class="btn btn-ghost" href="#products" data-i18n="hero.cta2">Unsere Produkte</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="container two-col">
+    <div class="about-text">
+      <p class="eyebrow" data-i18n="about.eyebrow">Über uns</p>
+      <h2 data-i18n="about.title">Italienische Feinkost mit Herz</h2>
+      <p data-i18n="about.p1">
+        Sapori Italiani ist mehr als ein Marktstand – es ist eine Einladung an Italien.
+        Mit Leidenschaft bringt René Roncadin handverlesene Spezialitäten von kleinen
+        italienischen Produzenten nach Vorarlberg.
+      </p>
+      <p data-i18n="about.p2">
+        Reife Käse aus den Bergen, traditionelle Salumi, sonnengereifte Oliven und
+        feine Antipasti: jedes Produkt erzählt seine Geschichte – ehrlich, regional,
+        und mit dem unverkennbaren Geschmack <em>la dolce vita</em>.
+      </p>
+      <ul class="check-list">
+        <li data-i18n="about.li1">Direktimport von Familienbetrieben</li>
+        <li data-i18n="about.li2">Frische Ware – jede Woche neu</li>
+        <li data-i18n="about.li3">Persönliche Beratung am Stand</li>
+      </ul>
+    </div>
+    <figure class="about-img">
+      <img src="assets/about-stand.jpg" alt="" loading="lazy" />
+    </figure>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section section-alt" id="products">
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow" data-i18n="products.eyebrow">Sortiment</p>
+      <h2 data-i18n="products.title">Was Sie bei uns finden</h2>
+      <p class="section-sub" data-i18n="products.sub">
+        Eine kleine Auswahl unserer Spezialitäten – das volle Sortiment finden Sie am Stand.
+      </p>
+    </header>
+
+    <div class="grid products-grid">
+      <article class="card">
+        <div class="card-img"><img src="assets/prod-formaggi.jpg" alt="" loading="lazy" /></div>
+        <h3 data-i18n="prod.cheese.title">Käse · Formaggi</h3>
+        <p data-i18n="prod.cheese.body">Parmigiano Reggiano, Pecorino, Gorgonzola, Burrata und mehr – aus traditionellen Käsereien.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-img"><img src="assets/prod-salumi.jpg" alt="" loading="lazy" /></div>
+        <h3 data-i18n="prod.salumi.title">Salumi · Wurstwaren</h3>
+        <p data-i18n="prod.salumi.body">Prosciutto di Parma, Salame, Bresaola, Mortadella – luftgetrocknet und voller Geschmack.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-img"><img src="assets/prod-olive.jpg" alt="" loading="lazy" /></div>
+        <h3 data-i18n="prod.olives.title">Oliven &amp; Antipasti</h3>
+        <p data-i18n="prod.olives.body">Sonnengereifte Oliven, eingelegtes Gemüse, sonnengetrocknete Tomaten – frisch aufgelegt.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-img"><img src="assets/prod-pasta.jpg" alt="" loading="lazy" /></div>
+        <h3 data-i18n="prod.pasta.title">Pasta &amp; Sugo</h3>
+        <p data-i18n="prod.pasta.body">Handgemachte Pasta, Tortellini, Sugo aus San-Marzano-Tomaten und Pestos aus Ligurien.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-img"><img src="assets/prod-olio.jpg" alt="" loading="lazy" /></div>
+        <h3 data-i18n="prod.oil.title">Öl &amp; Essig</h3>
+        <p data-i18n="prod.oil.body">Natives Olivenöl extra, Aceto Balsamico di Modena – Klassiker für jede italienische Küche.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-img"><img src="assets/prod-dolci.jpg" alt="" loading="lazy" /></div>
+        <h3 data-i18n="prod.sweet.title">Süßes · Dolci</h3>
+        <p data-i18n="prod.sweet.body">Cantuccini, Amaretti, Panettone zur Saison – kleine Versuchungen aus Italien.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- MARKETS -->
+<section class="section markets" id="markets">
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow" data-i18n="markets.eyebrow">Wo Sie uns finden</p>
+      <h2 class="script-h" data-i18n="markets.title">Ihr findet uns</h2>
+      <p class="section-sub" data-i18n="markets.sub">
+        Jede Woche auf den Wochenmärkten in Vorarlberg – wir freuen uns auf Ihren Besuch.
+      </p>
+    </header>
+
+    <div class="grid markets-grid">
+      <article class="market-card">
+        <div class="market-day" data-i18n="day.tue">Dienstag</div>
+        <div class="market-name">Markt Feldkirch</div>
+        <div class="market-meta">Vorarlberg · AT</div>
+      </article>
+      <article class="market-card">
+        <div class="market-day" data-i18n="day.wed">Mittwoch</div>
+        <div class="market-name">Markt Dornbirn</div>
+        <div class="market-meta">Vorarlberg · AT</div>
+      </article>
+      <article class="market-card">
+        <div class="market-day" data-i18n="day.fri">Freitag</div>
+        <div class="market-name">Markt Bregenz</div>
+        <div class="market-meta">Vorarlberg · AT</div>
+      </article>
+      <article class="market-card">
+        <div class="market-day" data-i18n="day.sat">Samstag</div>
+        <div class="market-name">Markt Dornbirn</div>
+        <div class="market-meta">Vorarlberg · AT</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section section-alt contact" id="contact">
+  <div class="container two-col">
+    <div>
+      <p class="eyebrow" data-i18n="contact.eyebrow">Kontakt</p>
+      <h2 data-i18n="contact.title">Sprechen Sie uns an</h2>
+      <p data-i18n="contact.body">
+        Sonderwünsche, Geschenkkörbe oder Fragen zu unserem Sortiment? Wir freuen uns auf Ihre Nachricht.
+      </p>
+
+      <ul class="contact-list">
+        <li>
+          <span class="contact-label" data-i18n="contact.phone">Telefon</span>
+          <a href="tel:+436764661861">+43 (0) 676 466 18 61</a>
+        </li>
+        <li>
+          <span class="contact-label" data-i18n="contact.email">E-Mail</span>
+          <a href="mailto:roncadinr@gmail.com">roncadinr@gmail.com</a>
+        </li>
+        <li>
+          <span class="contact-label" data-i18n="contact.owner">Inhaber</span>
+          <span>René Roncadin</span>
+        </li>
+      </ul>
+    </div>
+
+    <figure class="contact-img">
+      <img src="assets/contact-basket.jpg" alt="" loading="lazy" />
+    </figure>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark small">Sapori italiani</span>
+      <span class="brand-sub" data-i18n="brand.sub">Italienische Feinkost</span>
+    </div>
+    <p class="footer-meta">
+      © <span id="year"></span> Sapori Italiani · René Roncadin ·
+      <a href="mailto:roncadinr@gmail.com">roncadinr@gmail.com</a>
+    </p>
+  </div>
+  <div class="ribbon ribbon-bottom" aria-hidden="true">
+    <span class="ribbon-stripe ribbon-green"></span>
+    <span class="ribbon-stripe ribbon-white"></span>
+    <span class="ribbon-stripe ribbon-red"></span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
